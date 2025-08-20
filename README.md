@@ -1,2 +1,2 @@
 # sample-flask-auth
-API simples para autenticação de usuários em Python Flask
+Repositorio criado para armazenar o codigo da API de autenticação com o banco de dados
